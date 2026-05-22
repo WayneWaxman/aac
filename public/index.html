@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>AAC Communication Board</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>My Words</h1>
+    <div class="controls">
+      <label>Voice:
+        <select id="voiceSelect"></select>
+      </label>
+      <label>Rate:
+        <input type="range" id="rate" min="0.5" max="1.5" step="0.1" value="0.95" />
+      </label>
+      <button id="stopBtn" type="button">Stop</button>
+    </div>
+  </header>
+
+  <main id="board">
+    <!-- Core communication -->
+    <section class="group" aria-label="Core">
+      <button class="tile yes"      data-say="Yes"               data-emoji="✅"></button>
+      <button class="tile no"       data-say="No"                data-emoji="❌"></button>
+      <button class="tile like"     data-say="I like that"       data-emoji="😊"></button>
+      <button class="tile dislike"  data-say="I don't like that" data-emoji="🙁"></button>
+      <button class="tile more"     data-say="More please"       data-emoji="➕"></button>
+      <button class="tile break"    data-say="I need a break"    data-emoji="⏸️"></button>
+      <button class="tile done"     data-say="All done"          data-emoji="🏁"></button>
+      <button class="tile help"     data-say="Help please"       data-emoji="🙋"></button>
+      <button class="tile want"     data-say="I want"            data-emoji="🫴"></button>
+      <button class="tile please"   data-say="Please"            data-emoji="🙏"></button>
+      <button class="tile thanks"   data-say="Thank you"         data-emoji="💛"></button>
+      <button class="tile bathroom" data-say="Bathroom please"   data-emoji="🚻"></button>
+    </section>
+
+    <h2 class="section-title">Favorites</h2>
+    <section class="group favorites" aria-label="Preferred items">
+      <button class="tile fav" data-say="Cheez-Its"   data-emoji="🧀"></button>
+      <button class="tile fav" data-say="Mom"         data-emoji="👩"></button>
+      <button class="tile fav" data-say="Cake"        data-emoji="🍰"></button>
+      <button class="tile fav" data-say="Ice cream"   data-emoji="🍦"></button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
